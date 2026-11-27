@@ -55,4 +55,4 @@ Sentinel-2 land-cover classification using Random Forest, spectral indices, and 
 ### 🤝 Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github)](https://github.com/qureshi-kinza)
-[![LinkedIn](www.linkedin.com/in/kinza-hameed-123264168]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kinza-hameed-123264168/)
